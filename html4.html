@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Merto</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="css0.css">
+    
+</head>
+<body>
+
+        <div class="container mt-3">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb small text-muted">
+                <li class="breadcrumb-item"><a href="#" class="text-decoration-none text-muted merto-breadcrumb-link">Home</a></li>
+                <li class="breadcrumb-item"><a href="#" class="text-decoration-none text-muted merto-breadcrumb-link">Shop</a></li>
+                <li class="breadcrumb-item"><a href="#" class="text-decoration-none text-muted merto-breadcrumb-link">Home & Decor</a></li>
+                <li class="breadcrumb-item active" aria-current="page">14-inch Fashion Simplicity...</li>
+            </ol>
+        </nav>
+    </div>
+
+        <div class="container merto-product-container">
+        <div class="merto-grid-row">
+            
+                        <div class="merto-col-half">
+                <div class="merto-gallery-layout">
+                    
+                                        <div class="merto-thumbnails-col">
+                        <img src="../project/ooo.jpg" class="merto-thumb-img active" onclick="changeImage(this, './imge/furniture-6.jpg')">
+                        <img src="../project/ooo.jpg" class="merto-thumb-img" onclick="changeImage(this, './imge/furniture-7.jpg')">
+                        <img src="../project/ooo.jpg" class="merto-thumb-img" onclick="changeImage(this, './imge/furniture-6.jpg')">
+                    </div>
+
+                                        <div class="merto-main-image-wrapper">
+                        <span class="merto-discount-badge">-33%</span>
+                        <div class="merto-zoom-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    </div>
+
+                </div>
+            </div>
+
+                        <div class="merto-col-half">
+                <div class="merto-brand-name">Haworth</div>
+                <h1 class="merto-product-title">14-inch Fashion Simplicity Quality Wall Clock, Home Decor</h1>
+                
+                <div class="merto-rating-container">
+                    <div class="merto-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <span class="text-muted">(4.50)</span>
+                    <a href="#" class="merto-review-count ms-2">2 Reviews</a>
+                    <span class="text-muted mx-2">|</span>
+                    <a href="#" class="merto-review-count text-decoration-underline">Write a review</a>
+                </div>
+
+                <ul class="merto-features-list">
+                    <li><i class="fa-solid fa-check"></i> Light weight</li>
+                    <li><i class="fa-solid fa-check"></i> Easy to read</li>
+                    <li><i class="fa-solid fa-check"></i> Sheerness</li>
+                </ul>
+
+                <div class="merto-price-area">
+                    <span class="merto-current-price">$50</span>
+                    <span class="merto-old-price">$75</span>
+                    <span class="merto-save-price">(Save $25)</span>
+                </div>
+
+                <div class="merto-countdown-container">
+                    <div class="merto-countdown-box">784</div>
+                    <div class="merto-countdown-box">08</div>
+                    <div class="merto-countdown-box dark">17</div>
+                    <div class="merto-countdown-box dark" id="secondsBox">33</div>
+                </div>
+
+                <div class="merto-stock-status"><i class="fa-solid fa-check me-1"></i> in stock</div>
+
+                <div class="merto-actions-row">
+                    <div class="merto-quantity-wrapper">
+                        <button class="merto-qty-btn" onclick="updateQty(-1)">-</button>
+                        <input type="text" class="merto-qty-input" value="1" id="qtyInput" readonly>
+                        <button class="merto-qty-btn" onclick="updateQty(1)">+</button>
+                    </div>
+                    <button class="merto-btn-add-cart">
+                        <i class="fa-solid fa-plus"></i> Add to cart
+                    </button>
+                    <button class="merto-btn-buy-now">Buy Now</button>
+                </div>
+
+                <div class="merto-meta-actions">
+                    <a href="#"><i class="fa-regular fa-heart"></i> Add to wishlist</a>
+                    <a href="#"><i class="fa-solid fa-code-compare"></i> Add to compare</a>
+                </div>
+
+                <div class="merto-product-meta">
+                    <div class="mb-2"><span class="merto-meta-label">SKU:</span> LNSKAJPY95</div>
+                    <div class="mb-2"><span class="merto-meta-label">Categories:</span> Mirrors & Clocks, Office Furniture, Wall Decor</div>
+                    <div class="merto-social-share">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-pinterest-p"></i>
+                        <i class="fa-regular fa-envelope"></i>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+   <footer class="bg-dark text-white text-center py-3 pt-4">
+        <div class="container">
+            <div class="center-search">
+                <h3 class="text-white align-items-center">Let's Keep in touch</h3>
+                <form class="d-flex justify-content-center">
+                    <div class="position-relative w-50">
+                        <input class="form-control pe-5 custom-search bg-dark" type="search" placeholder="Search" aria-label="Search">
+                        <i class="fa-solid fa-arrow-right position-absolute top-50 end-0 translate-middle-y me-3 text-secondary"></i>
+                    </div>
+                </form>
+            </div>
+            <div class="row">
+                <div class="text-start col-3">
+                    <ul class="text-secondary list-unstyled p-3">
+                        <li class="mb-2">
+                            <img src="img/logo.png" alt="" class="w-25 h-25 m-1 ">
+                        </li>
+                        <li class="mb-2">
+                            <span><i class="fa-solid fa-location-dot m-1"></i>29 SE 2nd Ave, Miami Florida 33131, United States</span>
+                        </li>
+                        <li class="mb-2">
+                            <span><i class="fa-solid fa-envelope m-1"></i> info@example.com</span>
+                        </li>
+                        <li class="mb-2">
+                            <h4 class="text-white pt-2 ">(+92)3942 7879</h4>
+                        </li>
+                        <li class="d-flex justify-content-between mb-2 pt-2">
+                            <i class="fa-brands fa-facebook"></i>
+                            <i class="fa-brands fa-tiktok"></i>
+                            <i class="fa-solid fa-x"></i>
+                            <i class="fa-brands fa-youtube"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                        </li>
+                    </ul>
+                </div>
+                <div class="text-start col-3">
+                    <ul class="text-white list-unstyled p-4">
+                        <li class="mb-2">
+                            <h6>SHOPPING</h6>
+                        </li>
+                        <li class="mb-2">
+                            Wishlist
+                        </li>
+                        <li class="mb-2">
+                            Shop by Brand
+                        </li>
+                        <li class="mb-2">
+                            Offers
+                        </li>
+                        <li class="mb-2">
+                            Track order
+                        </li>
+                        <li class="mb-2">
+                            Size Guide
+                        </li>
+                    </ul>
+                </div>
+                <div class="text-start col-3">
+                    <ul class="text-white list-unstyled p-4">
+                        <li class="mb-2">
+                            <h6>INFOMATION</h6>
+                        </li>
+                        <li class="mb-2">
+                            Track Order
+                        </li>
+                        <li class="mb-2">
+                            Shipping & Returns
+                        </li>
+                        <li class="mb-2">
+                            About us
+                        </li>
+                        <li class="mb-2">
+                            Help
+                        </li>
+                        <li class="mb-2">
+                            Gift Cards
+                        </li>
+                    </ul>
+                </div>
+                <div class="text-start col-3">
+                    <ul class="text-white list-unstyled p-4">
+                        <li class="mb-2">
+                            <h6>ACCOUNT</h6>
+                        </li>
+                        <li class="mb-2">
+                            Cart
+                        </li>
+                        <li class="mb-2">
+                            My account
+                        </li>
+                        <li class="mb-2">
+                            My orders
+                        </li>
+                        <li class="mb-2">
+                            Wishlist
+                        </li>
+                        <li class="mb-2">
+                            Affiliate Program
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="contact-us border border-secondary p-4 text-start">
+                <div class="row">
+                    <div class="col-4 bg-dark text-white p-3">
+                        <h4 ><i class="fa-solid fa-phone me-2"></i> Didn't find what you were looking for?</h4>
+                        <a href="#" class="text-white">Contact Us</a>
+                    </div>
+                    <div class="col-4 bg-dark text-white p-3">
+                        <h4 ><i class="fa-solid fa-face-smile me-2"></i> How can we help you today?</h4>
+                        <a href="#" class="text-white">Help Center</a>
+                    </div>
+                    <div class="col-4 bg-dark text-white p-3">
+                        <h4 ><i class="fa-regular fa-comment me-2"></i> We'd love to hear what you think!</h4>
+                        <a href="#" class="text-white">Give Feedback</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/index.js"></script>
+</body>
+</html>
